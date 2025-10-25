@@ -1,0 +1,14 @@
+[project]
+name = "1-chatgpt-like-ui"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "dotenv>=0.9.9",
+    "langchain-community>=0.4",
+    "langchain-core>=1.0.1",
+    "langchain-ollama>=1.0.0",
+    "ollama>=0.6.0",
+    "streamlit>=1.50.0",
+]
