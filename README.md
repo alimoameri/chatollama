@@ -13,7 +13,7 @@ It allows multiple users to:
 
 ## Example Screenshot
 
-<img src="chatollama.png"></img>
+<img src="chatollama.webp"></img>
 
 ---
 
