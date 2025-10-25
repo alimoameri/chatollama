@@ -11,3 +11,4 @@ main.py
 .venv
 
 chatgpt-like-ui.txt
+users.json
